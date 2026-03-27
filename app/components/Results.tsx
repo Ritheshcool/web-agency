@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 const results = [
   { metric: "3.2×", label: "Average Revenue Uplift", description: "Clients see this within 90 days of launch", color: "text-blue-400" },
@@ -47,7 +47,7 @@ export default function Results() {
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <p className="text-cyan-400 text-sm font-semibold uppercase tracking-[0.2em] mb-4">
             Proof, Not Promises
@@ -66,7 +66,7 @@ export default function Results() {
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-40px" }}
-              transition={{ delay: i * 0.1, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ delay: i * 0.1, duration: 0.5, ease: "easeOut" }}
               whileHover={{ y: -4, boxShadow: "0 16px 40px rgba(0,0,0,0.3)" }}
               className="rounded-2xl border border-slate-800 bg-[#0d1520] p-6 text-center"
             >
@@ -86,7 +86,7 @@ export default function Results() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
-              transition={{ delay: i * 0.12, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ delay: i * 0.12, duration: 0.6, ease: "easeOut" }}
               whileHover={{ y: -4 }}
               className="rounded-2xl border border-slate-800 bg-[#0d1520] p-7"
             >

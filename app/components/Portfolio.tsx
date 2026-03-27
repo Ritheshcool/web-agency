@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 const projects = [
   {
@@ -57,7 +57,7 @@ export default function Portfolio() {
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <p className="text-purple-400 text-sm font-semibold uppercase tracking-[0.2em] mb-4">
             Technical Portfolio
@@ -80,7 +80,7 @@ export default function Portfolio() {
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ delay: i * 0.15, duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ delay: i * 0.15, duration: 0.65, ease: "easeOut" }}
               whileHover={{ y: -6, boxShadow: `0 28px 80px ${proj.shadowColor}` }}
               className="group relative rounded-2xl border border-slate-800 bg-[#0d1520] overflow-hidden transition-colors duration-300 hover:border-slate-700"
             >

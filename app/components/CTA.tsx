@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 export default function CTA() {
   return (
@@ -14,7 +14,7 @@ export default function CTA() {
         initial={{ opacity: 0, y: 32 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-80px" }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+        transition={{ duration: 0.7, ease: "easeOut" }}
       >
         <p className="text-blue-400 text-sm font-semibold uppercase tracking-[0.2em] mb-6">
           Limited Spots Available
